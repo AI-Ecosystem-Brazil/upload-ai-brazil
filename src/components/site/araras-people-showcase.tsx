@@ -1,3 +1,4 @@
+import { useEdition } from "@/data/edition-context";
 import { initialsOf, photoOf } from "@/data/people";
 import { Reveal } from "@/components/site/section";
 import claudeirShowcaseFoto from "@/assets/claudeir-ribeiro-palestrantes.jpeg.asset.json";
@@ -58,6 +59,7 @@ const SUPPORT: Person[] = [
 ];
 
 function Portrait({ person, tone }: { person: Person; tone: "gold" | "neon" | "quiet" }) {
+  const isPast = useEdition().status === "past";
   const photo = person.photo ?? photoOf(person.photoName ?? person.name);
   const frameClass =
     tone === "gold"
