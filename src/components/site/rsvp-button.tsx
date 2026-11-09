@@ -7,7 +7,7 @@ export function RsvpButton({
   variant = "solid",
   href,
 }: {
-  className?: string;
+  className?: string | undefined;
   label?: string;
   variant?: "solid" | "outline";
   href?: string | undefined;
