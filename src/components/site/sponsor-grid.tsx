@@ -39,36 +39,36 @@ export function SponsorGrid() {
       {edition.sponsorTiers
         .filter((t) => (t.sponsors?.length ?? 0) > 0)
         .map((t) => (
-            <Reveal key={t.tier}>
-              <div>
-                <h3 className="font-display text-xs font-semibold uppercase tracking-[0.24em] text-primary">
-                  {t.tier}
-                </h3>
-                <div className="mt-4 flex flex-wrap justify-center gap-4">
-                  {t.sponsors?.map((s) => (
-                    <div
-                      key={s.name}
-                      className={`${cardClass(s.light, s.large, s.compact)} ${s.wide ? "w-full sm:w-[calc(66.666%-0.5rem)] lg:w-[calc(50%-0.5rem)]" : "w-[calc(50%-0.5rem)] sm:w-[calc(33.333%-0.75rem)] lg:w-[calc(25%-0.75rem)]"}`}
-                    >
-                      <img
-                        src={s.logo}
-                        alt={`Logotipo ${s.name}`}
-                        loading="lazy"
-                        decoding="async"
-                        className={`${s.large ? "h-20" : s.compact ? "h-24" : "h-14"} w-full object-contain`}
-                      />
-                    </div>
-                  ))}
-                </div>
+          <Reveal key={t.tier}>
+            <div>
+              <h3 className="font-display text-xs font-semibold uppercase tracking-[0.24em] text-primary">
+                {t.tier}
+              </h3>
+              <div className="mt-4 flex flex-wrap justify-center gap-4">
+                {t.sponsors?.map((s) => (
+                  <div
+                    key={s.name}
+                    className={`${cardClass(s.light, s.large, s.compact)} ${s.wide ? "w-full sm:w-[calc(66.666%-0.5rem)] lg:w-[calc(50%-0.5rem)]" : "w-[calc(50%-0.5rem)] sm:w-[calc(33.333%-0.75rem)] lg:w-[calc(25%-0.75rem)]"}`}
+                  >
+                    <img
+                      src={s.logo}
+                      alt={`Logotipo ${s.name}`}
+                      loading="lazy"
+                      decoding="async"
+                      className={`${s.large ? "h-20" : s.compact ? "h-24" : "h-14"} w-full object-contain`}
+                    />
+                  </div>
+                ))}
               </div>
-            </Reveal>
-          ))}
+            </div>
+          </Reveal>
+        ))}
 
       {edition.status === "upcoming" ? (
         <div className="flex flex-col items-start gap-5">
           <p className="text-sm text-muted-foreground">
-            Quer expor sua marca para o maior ecossistema de IA do Brasil? Garanta
-            sua cota pela plataforma AI Brasil.
+            Quer expor sua marca para o maior ecossistema de IA do Brasil? Garanta sua cota pela
+            plataforma AI Brasil.
           </p>
           <RsvpButton variant="outline" label="Quero patrocinar" />
         </div>

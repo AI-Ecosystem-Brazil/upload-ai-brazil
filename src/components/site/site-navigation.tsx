@@ -107,7 +107,10 @@ export function SiteNavigation({ crossLink }: { crossLink?: CrossLink }) {
       </div>
 
       {open ? (
-        <div id="mobile-navigation" className="border-t border-border bg-background px-5 pb-5 pt-3 lg:hidden">
+        <div
+          id="mobile-navigation"
+          className="border-t border-border bg-background px-5 pb-5 pt-3 lg:hidden"
+        >
           <div className="mx-auto grid max-w-6xl gap-1">
             {items.map((item) => (
               <a

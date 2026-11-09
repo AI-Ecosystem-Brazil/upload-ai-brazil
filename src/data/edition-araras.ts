@@ -23,7 +23,12 @@ import seloAraras from "@/assets/selo-araras.jpg.asset.json";
 import logoNeolink from "@/assets/logo-neolink.png.asset.json";
 import logoGrupoPrimordium from "@/assets/logo-grupo-primordium-2026.png.asset.json";
 
-const TBD = (time: string, period: Session["period"], kind: Session["kind"], title: string): Session => ({
+const TBD = (
+  time: string,
+  period: Session["period"],
+  kind: Session["kind"],
+  title: string,
+): Session => ({
   time,
   period,
   kind,
@@ -184,7 +189,8 @@ const PALCO: Session[] = [
     time: "16h00",
     period: "tarde",
     kind: "palestra",
-    title: "A Competição da Inteligência · O modelo mental para transformar a IA em vantagem competitiva",
+    title:
+      "A Competição da Inteligência · O modelo mental para transformar a IA em vantagem competitiva",
     people: [{ name: "Marcio Chleba", role: "Palestrante" }],
   },
   {
@@ -325,8 +331,7 @@ const TRACKS: Track[] = [
   {
     id: "palco",
     name: "Palco principal",
-    description:
-      "Auditório da FHO: abertura, keynotes, palestras e painéis do dia inteiro.",
+    description: "Auditório da FHO: abertura, keynotes, palestras e painéis do dia inteiro.",
     sessions: PALCO,
   },
   {
@@ -360,7 +365,8 @@ export const ARARAS_EDITION: Edition = {
   city: "Araras, SP",
   format: "Presencial",
   organizer: "Jairo Segre",
-  rsvpUrl: "https://ai.eco.br/plans/1987849?bundle_token=a787af0f0803c189379298c03fe83acc&utm_source=manual",
+  rsvpUrl:
+    "https://ai.eco.br/plans/1987849?bundle_token=a787af0f0803c189379298c03fe83acc&utm_source=manual",
   sealImage: seloAraras.url,
   whatsappUrl: "https://wa.me/5519981034103",
   tracks: TRACKS,
@@ -420,6 +426,5 @@ export const ARARAS_EDITION: Edition = {
   ],
   mapEmbedUrl:
     "https://www.google.com/maps?q=Av.%20Dr.%20Maximiliano%20Baruto%2C%20500%20-%20Jardim%20Universitario%2C%20Araras%20-%20SP%2C%2013607-339&output=embed",
-  mapAddress:
-    "Av. Dr. Maximiliano Baruto, 500 - Jardim Universitario, Araras - SP, 13607-339",
+  mapAddress: "Av. Dr. Maximiliano Baruto, 500 - Jardim Universitario, Araras - SP, 13607-339",
 };

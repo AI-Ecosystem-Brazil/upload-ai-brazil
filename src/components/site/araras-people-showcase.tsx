@@ -62,11 +62,7 @@ function Portrait({ person, tone }: { person: Person; tone: "gold" | "neon" | "q
   const isPast = useEdition().status === "past";
   const photo = person.photo ?? photoOf(person.photoName ?? person.name);
   const frameClass =
-    tone === "gold"
-      ? "frame-gold"
-      : tone === "neon"
-        ? "frame-neon"
-        : "border-border";
+    tone === "gold" ? "frame-gold" : tone === "neon" ? "frame-neon" : "border-border";
 
   return (
     <div className={`group relative overflow-hidden rounded-lg border ${frameClass}`}>
@@ -89,7 +85,10 @@ function Portrait({ person, tone }: { person: Person; tone: "gold" | "neon" | "q
           }
           className="flex aspect-[4/5] w-full items-center justify-center bg-surface-2"
         >
-          <span aria-hidden className="flex h-20 w-20 items-center justify-center rounded-full bg-brand-gradient font-display text-xl font-bold text-primary-foreground">
+          <span
+            aria-hidden
+            className="flex h-20 w-20 items-center justify-center rounded-full bg-brand-gradient font-display text-xl font-bold text-primary-foreground"
+          >
             {initialsOf(person.name)}
           </span>
         </div>
@@ -142,7 +141,8 @@ export function ArarasPeopleShowcase() {
           Keynote Speakers
         </h3>
         <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-          Três trajetórias de referência no palco principal, com visões que conectam negócios, inclusão e os desafios da nova era da IA.
+          Três trajetórias de referência no palco principal, com visões que conectam negócios,
+          inclusão e os desafios da nova era da IA.
         </p>
         <div className="mt-7 grid gap-5 sm:grid-cols-3 sm:gap-6">
           {KEYNOTES.map((person, index) => (
@@ -193,7 +193,9 @@ export function ArarasPeopleShowcase() {
                 <div className="px-1 pb-2">
                   <h3 className="mt-3 text-sm font-semibold leading-snug">{person.name}</h3>
                   {person.role ? (
-                    <p className="mt-1 text-xs leading-relaxed text-muted-foreground">{person.role}</p>
+                    <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
+                      {person.role}
+                    </p>
                   ) : null}
                 </div>
               </article>

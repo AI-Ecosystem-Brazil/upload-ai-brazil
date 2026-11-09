@@ -52,8 +52,7 @@ export function Hero({
               />
             </div>
             <h1 className="mt-5 text-4xl font-bold leading-[1.04] sm:text-6xl lg:text-7xl">
-              {titleLead} <span className="text-brand-gradient">{titleHighlight}</span>{" "}
-              {titleTail}
+              {titleLead} <span className="text-brand-gradient">{titleHighlight}</span> {titleTail}
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground sm:text-xl">
               {intro}
