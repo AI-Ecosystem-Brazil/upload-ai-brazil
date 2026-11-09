@@ -57,7 +57,7 @@ export function Venue() {
         </div>
       </Reveal>
 
-      {edition.slug === "araras-2026" ? (
+      {edition.slug === "araras-2026" && edition.status !== "past" ? (
         <div className="grid gap-4 md:grid-cols-2">
           <Reveal>
             <div className="flex h-full flex-col items-start border-t border-border pt-6">

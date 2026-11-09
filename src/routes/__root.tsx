@@ -81,7 +81,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "O esquenta do maior evento de inteligência artificial da América Latina.",
+          "Upload AI Brasil: registro das edições de 2026 e continuidade da comunidade AI Brasil em ai.eco.br.",
       },
       { name: "author", content: "AI Brasil" },
       { property: "og:type", content: "website" },

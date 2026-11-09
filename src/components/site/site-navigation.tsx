@@ -3,7 +3,7 @@ import { Link } from "@tanstack/react-router";
 import { Menu, X } from "lucide-react";
 import logoAsset from "@/assets/logo-aibrasil.png.asset.json";
 import { Button } from "@/components/ui/button";
-import { RsvpButton } from "@/components/site/rsvp-button";
+import { PastEditionCta, RsvpButton } from "@/components/site/rsvp-button";
 import { useEdition } from "@/data/edition-context";
 import { cn } from "@/lib/utils";
 
@@ -86,11 +86,7 @@ export function SiteNavigation({ crossLink }: { crossLink?: CrossLink }) {
             </Link>
           ) : null}
           {isPast ? (
-            <RsvpButton
-              className="ml-2 px-5 py-2.5 text-xs"
-              label="Fotos e vídeos"
-              href={edition.downloadUrl}
-            />
+            <PastEditionCta className="ml-2 px-5 py-2.5 text-xs" short />
           ) : (
             <RsvpButton className="ml-2 px-5 py-2.5 text-xs" />
           )}
@@ -133,7 +129,7 @@ export function SiteNavigation({ crossLink }: { crossLink?: CrossLink }) {
               </Link>
             ) : null}
             {isPast ? (
-              <RsvpButton className="mt-3 w-full" label="Fotos e vídeos" href={edition.downloadUrl} />
+              <PastEditionCta className="mt-3 w-full" short />
             ) : (
               <RsvpButton className="mt-3 w-full" />
             )}

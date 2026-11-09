@@ -55,7 +55,7 @@ const eventJsonLd = {
   organizer: { "@type": "Organization", name: "AI Brasil", url: E.rsvpUrl },
 };
 
-const CROSS_LINK = { to: "/", label: "Ver próxima edição · Araras 23/09" };
+const CROSS_LINK = { to: "/", label: "Registro de Araras · Setembro 2026" };
 
 function LegacyEdition() {
   return (

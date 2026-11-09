@@ -150,7 +150,7 @@ export function ArarasPeopleShowcase() {
       <div className="grid gap-14 lg:grid-cols-[1.35fr_0.65fr]">
         <div>
           <h3 className="font-display text-xs font-semibold uppercase tracking-[0.24em] text-primary">
-            Palestrantes e painelistas
+            Nomes da programação
           </h3>
           <div className="mt-6 grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 sm:gap-5">
             {SPEAKERS.map((person, index) => (

@@ -2,7 +2,7 @@ import { Link } from "@tanstack/react-router";
 import seloAsset from "@/assets/selo-aibrasil.png.asset.json";
 import { useEdition } from "@/data/edition-context";
 import { Countdown } from "@/components/site/countdown";
-import { RsvpButton } from "@/components/site/rsvp-button";
+import { PastEditionCta, RsvpButton } from "@/components/site/rsvp-button";
 import { SiteNavigation } from "@/components/site/site-navigation";
 
 export function Hero({
@@ -82,10 +82,7 @@ export function Hero({
 
             <div className="mt-8 flex flex-col items-start gap-5 sm:flex-row sm:items-center">
               {isPast ? (
-                <RsvpButton
-                  label="Download de fotos e vídeos"
-                  href={edition.downloadUrl}
-                />
+                <PastEditionCta />
               ) : (
                 <>
                   <RsvpButton />

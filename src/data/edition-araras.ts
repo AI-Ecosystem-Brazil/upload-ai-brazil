@@ -348,10 +348,10 @@ const ALL_SESSIONS = TRACKS.flatMap((t) => t.sessions);
 export const ARARAS_EDITION: Edition = {
   slug: "araras-2026",
   path: "/",
-  status: "upcoming",
+  status: "past",
   name: "Upload AI Brasil · Araras 2026",
   shortName: "Araras · Setembro 2026",
-  tagline: "O esquenta do maior evento de IA da América Latina",
+  tagline: "Registro da edição de Araras, 23 de setembro de 2026",
   dateISO: "2026-09-23T08:30:00-03:00",
   endISO: "2026-09-23T18:00:00-03:00",
   dateLabel: "23 de setembro de 2026 · quarta-feira",

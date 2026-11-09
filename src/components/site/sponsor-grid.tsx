@@ -4,7 +4,6 @@ import { RsvpButton } from "@/components/site/rsvp-button";
 
 export function SponsorGrid() {
   const edition = useEdition();
-  const linkUrl = edition.status === "past" ? edition.downloadUrl : edition.rsvpUrl;
 
   const cardClass = (light?: boolean, large?: boolean, compact?: boolean) =>
     `flex items-center justify-center rounded-lg border border-border transition-all duration-200 hover:-translate-y-0.5 hover:border-primary/60 focus-visible:border-primary ${
@@ -37,8 +36,9 @@ export function SponsorGrid() {
         </div>
       </Reveal>
 
-      {edition.status === "upcoming"
-        ? edition.sponsorTiers.map((t) => (
+      {edition.sponsorTiers
+        .filter((t) => (t.sponsors?.length ?? 0) > 0)
+        .map((t) => (
             <Reveal key={t.tier}>
               <div>
                 <h3 className="font-display text-xs font-semibold uppercase tracking-[0.24em] text-primary">
@@ -62,8 +62,7 @@ export function SponsorGrid() {
                 </div>
               </div>
             </Reveal>
-          ))
-        : null}
+          ))}
 
       {edition.status === "upcoming" ? (
         <div className="flex flex-col items-start gap-5">
