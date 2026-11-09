@@ -80,7 +80,11 @@ function Portrait({ person, tone }: { person: Person; tone: "gold" | "neon" | "q
         />
       ) : (
         <div
-          aria-label={`Foto de ${person.name} será divulgada em breve`}
+          aria-label={
+            isPast
+              ? `Retrato não disponível no registro — ${person.name}`
+              : `Foto de ${person.name} será divulgada em breve`
+          }
           className="flex aspect-[4/5] w-full items-center justify-center bg-surface-2"
         >
           <span aria-hidden className="flex h-20 w-20 items-center justify-center rounded-full bg-brand-gradient font-display text-xl font-bold text-primary-foreground">
