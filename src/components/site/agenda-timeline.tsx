@@ -108,20 +108,31 @@ function PanelPeople({ people, sessionKey }: { people: Participant[]; sessionKey
       <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3">
         {people.map((p) => (
           <li key={`${sessionKey}-${p.name}`} className="min-w-0">
-            <div className={cn(
-              "flex h-full items-center gap-3 rounded-lg border border-border bg-background/35 p-3",
-              recognitionEnabled && isRecognizedPerson(p.name) && "border-gold/55 bg-gold/5",
-            )}>
+            <div
+              className={cn(
+                "flex h-full items-center gap-3 rounded-lg border border-border bg-background/35 p-3",
+                recognitionEnabled && isRecognizedPerson(p.name) && "border-gold/55 bg-gold/5",
+              )}
+            >
               <Avatar
                 name={p.name}
                 size="sm"
-                className={recognitionEnabled && isRecognizedPerson(p.name) ? "border-gold ring-2 ring-gold/20" : ""}
+                className={
+                  recognitionEnabled && isRecognizedPerson(p.name)
+                    ? "border-gold ring-2 ring-gold/20"
+                    : ""
+                }
               />
               <div className="min-w-0">
                 <p className="text-xs font-semibold leading-snug text-foreground">{p.name}</p>
                 <p className="mt-1 text-[10px] leading-snug text-muted-foreground">{p.role}</p>
                 {p.profileUrl ? (
-                  <a href={p.profileUrl} target="_blank" rel="noopener noreferrer" className="mt-1 inline-flex text-[10px] font-semibold text-primary underline-offset-2 hover:underline">
+                  <a
+                    href={p.profileUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-1 inline-flex text-[10px] font-semibold text-primary underline-offset-2 hover:underline"
+                  >
                     Ver perfil
                   </a>
                 ) : null}
@@ -170,7 +181,8 @@ function TbdCard({ session }: { session: Session }) {
 }
 
 function KeynoteCard({ session }: { session: Session }) {
-  const lead = session.people?.find((person) => isKeynoteSpeaker(person.name)) ?? session.people?.[0];
+  const lead =
+    session.people?.find((person) => isKeynoteSpeaker(person.name)) ?? session.people?.[0];
   const photo = lead ? photoOf(lead.name) : undefined;
   const additionalPeople = session.people?.filter((person) => person.name !== lead?.name) ?? [];
 
@@ -269,10 +281,14 @@ function StandardCard({ session }: { session: Session }) {
   const highlighted = Boolean(session.highlight || recognized);
 
   return (
-    <article className={cn(
-      "rounded-lg border bg-surface/60 p-5 transition-colors duration-200 sm:p-6",
-      highlighted ? "border-gold/55 shadow-gold-soft hover:border-gold" : "border-border hover:border-primary/40",
-    )}>
+    <article
+      className={cn(
+        "rounded-lg border bg-surface/60 p-5 transition-colors duration-200 sm:p-6",
+        highlighted
+          ? "border-gold/55 shadow-gold-soft hover:border-gold"
+          : "border-border hover:border-primary/40",
+      )}
+    >
       <div className="flex flex-wrap items-center gap-3">
         <span className="font-display text-lg font-bold tabular-nums text-primary">
           {session.time}
@@ -418,11 +434,12 @@ export function AgendaTimeline() {
   const changeTrackFromKeyboard = (event: KeyboardEvent<HTMLButtonElement>, index: number) => {
     if (!tracks || !["ArrowLeft", "ArrowRight", "Home", "End"].includes(event.key)) return;
     event.preventDefault();
-    const nextIndex = event.key === "Home"
-      ? 0
-      : event.key === "End"
-        ? tracks.length - 1
-        : (index + (event.key === "ArrowRight" ? 1 : -1) + tracks.length) % tracks.length;
+    const nextIndex =
+      event.key === "Home"
+        ? 0
+        : event.key === "End"
+          ? tracks.length - 1
+          : (index + (event.key === "ArrowRight" ? 1 : -1) + tracks.length) % tracks.length;
     const nextTrack = tracks[nextIndex];
     if (!nextTrack) return;
     setTrackId(nextTrack.id);
@@ -465,9 +482,7 @@ export function AgendaTimeline() {
         </div>
       ) : null}
 
-      <div
-        className="sticky top-16 z-20 -mx-5 border-y border-border/70 bg-background/95 px-5 py-4 backdrop-blur sm:static sm:mx-0 sm:border-0 sm:bg-transparent sm:px-0 sm:py-0"
-      >
+      <div className="sticky top-16 z-20 -mx-5 border-y border-border/70 bg-background/95 px-5 py-4 backdrop-blur sm:static sm:mx-0 sm:border-0 sm:bg-transparent sm:px-0 sm:py-0">
         <div className="grid grid-cols-[minmax(0,1fr)_auto] items-end gap-4">
           <div className="min-w-0">
             {activeTrack?.description ? (
@@ -485,7 +500,11 @@ export function AgendaTimeline() {
         </div>
       </div>
 
-      <div id={`${tabsId}-panel`} role="tabpanel" aria-labelledby={activeTrack ? `${tabsId}-${activeTrack.id}` : undefined}>
+      <div
+        id={`${tabsId}-panel`}
+        role="tabpanel"
+        aria-labelledby={activeTrack ? `${tabsId}-${activeTrack.id}` : undefined}
+      >
         {sessions.length ? (
           <SessionList sessions={sessions} />
         ) : (

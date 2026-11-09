@@ -29,12 +29,7 @@ export function RsvpButton({
     );
   }
   return (
-    <a
-      href={target}
-      target="_blank"
-      rel="noreferrer noopener"
-      className={classes}
-    >
+    <a href={target} target="_blank" rel="noreferrer noopener" className={classes}>
       {label}
     </a>
   );

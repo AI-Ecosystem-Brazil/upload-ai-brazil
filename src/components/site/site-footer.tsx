@@ -3,11 +3,7 @@ import logoAsset from "@/assets/logo-aibrasil.png.asset.json";
 import { useEdition } from "@/data/edition-context";
 import { PastEditionCta, RsvpButton } from "@/components/site/rsvp-button";
 
-export function SiteFooter({
-  crossLink,
-}: {
-  crossLink?: { to: string; label: string };
-}) {
+export function SiteFooter({ crossLink }: { crossLink?: { to: string; label: string } }) {
   const edition = useEdition();
   const isPast = edition.status === "past";
 
@@ -38,17 +34,21 @@ export function SiteFooter({
           ) : null}
         </div>
         <nav aria-label="Navegação do rodapé" className="grid gap-3 text-sm">
-          <a href="#palestrantes" className="text-muted-foreground hover:text-foreground">Palestrantes</a>
-          <a href="#programacao" className="text-muted-foreground hover:text-foreground">Programação</a>
-          <a href="#local" className="text-muted-foreground hover:text-foreground">Local</a>
-          <a href="#patrocinadores" className="text-muted-foreground hover:text-foreground">Marcas</a>
+          <a href="#palestrantes" className="text-muted-foreground hover:text-foreground">
+            Palestrantes
+          </a>
+          <a href="#programacao" className="text-muted-foreground hover:text-foreground">
+            Programação
+          </a>
+          <a href="#local" className="text-muted-foreground hover:text-foreground">
+            Local
+          </a>
+          <a href="#patrocinadores" className="text-muted-foreground hover:text-foreground">
+            Marcas
+          </a>
         </nav>
         <div className="flex flex-col items-start gap-4 md:items-end">
-          {isPast ? (
-            <PastEditionCta variant="outline" />
-          ) : (
-            <RsvpButton variant="outline" />
-          )}
+          {isPast ? <PastEditionCta variant="outline" /> : <RsvpButton variant="outline" />}
           {isPast && edition.whatsappUrl ? (
             <a
               href={edition.whatsappUrl}

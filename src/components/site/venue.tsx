@@ -16,9 +16,7 @@ export function Venue() {
               <p className="font-display text-xs font-semibold uppercase tracking-[0.24em] text-primary">
                 {i.label}
               </p>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                {i.value}
-              </p>
+              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{i.value}</p>
             </div>
           </Reveal>
         ))}
@@ -50,8 +48,7 @@ export function Venue() {
             />
           ) : (
             <p className="mt-4 rounded-xl border border-dashed border-border/70 bg-background/30 p-6 text-sm leading-relaxed text-muted-foreground">
-              Endereço completo e mapa da {edition.venue} serão divulgados em
-              breve.
+              Endereço completo e mapa da {edition.venue} serão divulgados em breve.
             </p>
           )}
         </div>

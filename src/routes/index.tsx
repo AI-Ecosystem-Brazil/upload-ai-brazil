@@ -52,9 +52,7 @@ const eventJsonLd = {
       addressCountry: "BR",
     },
   },
-  organizer: [
-    { "@type": "Person", name: "Jairo Segre" },
-  ],
+  organizer: [{ "@type": "Person", name: "Jairo Segre" }],
 };
 
 const CROSS_LINK = { to: "/sp-agosto-2026", label: "Registro de São Paulo · Agosto 2026" };
@@ -76,7 +74,10 @@ function Index() {
           crossLink={CROSS_LINK}
         />
 
-        <section aria-labelledby="continuidade-title" className="border-y border-gold/20 bg-impact-band">
+        <section
+          aria-labelledby="continuidade-title"
+          className="border-y border-gold/20 bg-impact-band"
+        >
           <div className="mx-auto grid w-full max-w-6xl gap-6 px-5 py-10 sm:px-8 md:grid-cols-[0.72fr_1.28fr] md:items-center md:py-14">
             <p className="font-display text-xs font-semibold uppercase tracking-[0.24em] text-gold">
               Do encontro à continuidade
@@ -86,7 +87,9 @@ function Index() {
                 O registro do ciclo 2026 segue vivo na comunidade
               </h2>
               <p className="mt-3 max-w-3xl leading-relaxed text-muted-foreground">
-                Esta página preserva a edição de Araras como parte do ciclo 2026 do Upload AI Brasil. As trocas continuam na plataforma da comunidade AI Brasil, e o convite é construir juntos o ciclo 2027.
+                Esta página preserva a edição de Araras como parte do ciclo 2026 do Upload AI
+                Brasil. As trocas continuam na plataforma da comunidade AI Brasil, e o convite é
+                construir juntos o ciclo 2027.
               </p>
               <div className="mt-6 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
                 <RsvpButton label="Continuar na comunidade" href={COMMUNITY_URL} />
@@ -103,23 +106,23 @@ function Index() {
           </div>
         </section>
 
-          <Section
+        <Section
           id="palestrantes"
           eyebrow="Pessoas"
           title="Nomes da programação"
           intro="Nomes divulgados na programação da edição de Araras. Esta lista reflete o que foi anunciado e não confirma, por si só, a participação de cada pessoa no dia."
-            className="bg-surface/20"
-          >
+          className="bg-surface/20"
+        >
           <ArarasPeopleShowcase />
         </Section>
 
-          <Section
+        <Section
           id="programacao"
           eyebrow="Programação"
           title="Programação divulgada da edição"
           intro="Este arquivo preserva a programação divulgada. Itens que estavam a definir não são uma programação futura nem confirmam a realização de atividades."
-            className="bg-surface/20"
-          >
+          className="bg-surface/20"
+        >
           <AgendaTimeline />
         </Section>
 
@@ -146,14 +149,20 @@ function Index() {
           <div className="relative mx-auto max-w-3xl px-5 text-center sm:px-8">
             <Reveal>
               <h2 className="text-3xl font-bold leading-tight sm:text-4xl">
-                Araras fica no registro. <span className="text-brand-gradient">A conversa continua.</span>
+                Araras fica no registro.{" "}
+                <span className="text-brand-gradient">A conversa continua.</span>
               </h2>
               <p className="mt-4 text-base text-muted-foreground sm:text-lg">
-                Edição realizada em {E.dateLabel}, {E.timeLabel}, na {E.venue}. Siga conectado à comunidade AI Brasil em ai.eco.br.
+                Edição realizada em {E.dateLabel}, {E.timeLabel}, na {E.venue}. Siga conectado à
+                comunidade AI Brasil em ai.eco.br.
               </p>
               <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
                 <RsvpButton label="Continuar na comunidade" href={COMMUNITY_URL} />
-                <RsvpButton variant="outline" label="Conhecer formas de apoiar" href={SUPPORT_URL} />
+                <RsvpButton
+                  variant="outline"
+                  label="Conhecer formas de apoiar"
+                  href={SUPPORT_URL}
+                />
               </div>
             </Reveal>
           </div>
