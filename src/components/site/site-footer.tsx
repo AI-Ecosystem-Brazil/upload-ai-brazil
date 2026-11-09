@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import logoAsset from "@/assets/logo-aibrasil.png.asset.json";
 import { useEdition } from "@/data/edition-context";
-import { RsvpButton } from "@/components/site/rsvp-button";
+import { PastEditionCta, RsvpButton } from "@/components/site/rsvp-button";
 
 export function SiteFooter({
   crossLink,
@@ -45,15 +45,20 @@ export function SiteFooter({
         </nav>
         <div className="flex flex-col items-start gap-4 md:items-end">
           {isPast ? (
-            <RsvpButton
-              variant="outline"
-              label="Download de fotos e vídeos"
-              href={edition.downloadUrl}
-            />
+            <PastEditionCta variant="outline" />
           ) : (
             <RsvpButton variant="outline" />
           )}
-          {edition.rsvpUrl ? (
+          {isPast && edition.whatsappUrl ? (
+            <a
+              href={edition.whatsappUrl}
+              target="_blank"
+              rel="noreferrer noopener"
+              className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+            >
+              Contato sobre o registro · WhatsApp
+            </a>
+          ) : !isPast && edition.rsvpUrl ? (
             <a
               href={edition.rsvpUrl}
               target="_blank"

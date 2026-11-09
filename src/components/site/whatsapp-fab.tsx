@@ -3,14 +3,15 @@ import { useEdition } from "@/data/edition-context";
 export function WhatsAppFab() {
   const edition = useEdition();
   if (!edition.whatsappUrl) return null;
+  const isPast = edition.status === "past";
 
   return (
     <a
       href={edition.whatsappUrl}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Tirar dúvidas sobre o evento no WhatsApp"
-      title="Dúvidas sobre o evento? Fale no WhatsApp"
+      aria-label={isPast ? "Contato sobre o registro do evento no WhatsApp" : "Tirar dúvidas sobre o evento no WhatsApp"}
+      title={isPast ? "Contato sobre o registro do evento no WhatsApp" : "Dúvidas sobre o evento? Fale no WhatsApp"}
       className="group fixed bottom-24 right-4 z-40 flex h-12 w-12 items-center justify-center rounded-full border border-primary/30 bg-surface/95 text-primary shadow-lime-glow backdrop-blur transition-transform duration-200 hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background motion-reduce:transition-none motion-reduce:hover:scale-100 md:bottom-6 md:right-6 md:h-14 md:w-14"
     >
       <svg

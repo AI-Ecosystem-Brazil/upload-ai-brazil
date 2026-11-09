@@ -135,6 +135,7 @@ function PanelPeople({ people, sessionKey }: { people: Participant[]; sessionKey
 }
 
 function TbdCard({ session }: { session: Session }) {
+  const isPast = useEdition().status === "past";
   return (
     <article className="rounded-lg border border-dashed border-border/70 bg-surface/25 px-4 py-3 sm:rounded-xl sm:px-5 sm:py-4">
       <div className="flex flex-wrap items-center gap-3">
@@ -145,13 +146,17 @@ function TbdCard({ session }: { session: Session }) {
           {KIND_LABEL[session.kind]}
         </span>
         <span className="rounded-full border border-accent/40 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-accent">
-          A definir
+          {isPast ? "Não confirmado no registro" : "A definir"}
         </span>
       </div>
       <h3 className="mt-2 text-sm font-semibold leading-snug text-muted-foreground sm:text-base">
         {session.title}
       </h3>
-      {session.description ? (
+      {isPast ? (
+        <p className="mt-1.5 text-xs leading-relaxed text-muted-foreground">
+          Item sem confirmação no registro da programação divulgada.
+        </p>
+      ) : session.description ? (
         <p className="mt-1.5 text-xs leading-relaxed text-muted-foreground">
           {session.description}
         </p>
