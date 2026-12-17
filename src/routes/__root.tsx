@@ -34,7 +34,7 @@ function NotFoundComponent() {
   );
 }
 
-function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
+function ErrorComponent({ error, reset }: { error: unknown; reset: () => void }) {
   console.error(error);
   const router = useRouter();
   useEffect(() => {
@@ -81,7 +81,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "Upload AI Brasil: registro das edições de 2026 e continuidade da comunidade AI Brasil em ai.eco.br.",
+          "Upload AI Brasil: registro das edições de 2026 e continuidade do Ecossistema AI Brasil em ai.eco.br.",
       },
       { name: "author", content: "AI Brasil" },
       { property: "og:type", content: "website" },

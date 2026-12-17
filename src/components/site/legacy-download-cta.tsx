@@ -20,16 +20,12 @@ export function LegacyDownloadCta() {
                 Download de fotos e vídeos
               </h2>
               <p className="mt-2 max-w-xl text-sm leading-relaxed text-muted-foreground">
-                Todo o registro da edição realizada no InovaBRA Habitat está
-                disponível para a comunidade AI Brasil.
+                Todo o registro da edição realizada no InovaBRA Habitat está disponível para o
+                Ecossistema AI Brasil.
               </p>
             </div>
           </div>
-          <RsvpButton
-            label="Acessar arquivos"
-            href={edition.downloadUrl}
-            className="shrink-0"
-          />
+          <RsvpButton label="Acessar arquivos" href={edition.downloadUrl} className="shrink-0" />
         </div>
       </Reveal>
     </section>

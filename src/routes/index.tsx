@@ -14,7 +14,7 @@ import { BackToTop } from "@/components/site/back-to-top";
 
 const TITLE = "Upload AI Brasil Araras 2026 — registro da edição na FHO";
 const DESCRIPTION =
-  "Registro da edição do Upload AI Brasil realizada em 23 de setembro de 2026, na FHO, em Araras/SP: programação divulgada, nomes e marcas da edição e continuidade na comunidade AI Brasil.";
+  "Registro da edição do Upload AI Brasil realizada em 23 de setembro de 2026, na FHO, em Araras/SP: programação divulgada, nomes e marcas da edição e continuidade no Ecossistema AI Brasil.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -70,7 +70,7 @@ function Index() {
           titleLead="Upload AI Brasil"
           titleHighlight="Araras 2026"
           titleTail="Memória que continua."
-          intro="Registro da edição de 23 de setembro de 2026, na FHO, em Araras. Consulte a programação divulgada e siga conectado à comunidade AI Brasil em ai.eco.br."
+          intro="Registro da edição de 23 de setembro de 2026, na FHO, em Araras. Consulte a programação divulgada e siga conectado ao Ecossistema AI Brasil em ai.eco.br."
           crossLink={CROSS_LINK}
         />
 
@@ -84,15 +84,15 @@ function Index() {
             </p>
             <div>
               <h2 id="continuidade-title" className="text-2xl font-bold leading-tight sm:text-3xl">
-                O registro do ciclo 2026 segue vivo na comunidade
+                O registro do ciclo 2026 segue vivo no Ecossistema AI Brasil
               </h2>
               <p className="mt-3 max-w-3xl leading-relaxed text-muted-foreground">
                 Esta página preserva a edição de Araras como parte do ciclo 2026 do Upload AI
-                Brasil. As trocas continuam na plataforma da comunidade AI Brasil, e o convite é
+                Brasil. As trocas continuam na plataforma do Ecossistema AI Brasil, e o convite é
                 construir juntos o ciclo 2027.
               </p>
               <div className="mt-6 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
-                <RsvpButton label="Continuar na comunidade" href={COMMUNITY_URL} />
+                <RsvpButton label="Continuar no Ecossistema AI Brasil" href={COMMUNITY_URL} />
                 <a
                   href={SUPPORT_URL}
                   target="_blank"
@@ -153,11 +153,11 @@ function Index() {
                 <span className="text-brand-gradient">A conversa continua.</span>
               </h2>
               <p className="mt-4 text-base text-muted-foreground sm:text-lg">
-                Edição realizada em {E.dateLabel}, {E.timeLabel}, na {E.venue}. Siga conectado à
-                comunidade AI Brasil em ai.eco.br.
+                Edição realizada em {E.dateLabel}, {E.timeLabel}, na {E.venue}. Siga conectado ao
+                Ecossistema AI Brasil em ai.eco.br.
               </p>
               <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
-                <RsvpButton label="Continuar na comunidade" href={COMMUNITY_URL} />
+                <RsvpButton label="Continuar no Ecossistema AI Brasil" href={COMMUNITY_URL} />
                 <RsvpButton
                   variant="outline"
                   label="Conhecer formas de apoiar"
@@ -175,7 +175,11 @@ function Index() {
 
         {/* CTA fixo no mobile */}
         <div className="fixed inset-x-0 bottom-0 z-50 border-t border-border bg-background/95 p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur md:hidden">
-          <RsvpButton className="w-full" label="Continuar na comunidade" href={COMMUNITY_URL} />
+          <RsvpButton
+            className="w-full"
+            label="Continuar no Ecossistema AI Brasil"
+            href={COMMUNITY_URL}
+          />
         </div>
       </div>
     </EditionProvider>

@@ -118,7 +118,7 @@ function LegacyEdition() {
           id="galeria"
           eyebrow="Bastidores"
           title="O ecossistema em movimento"
-          intro="Registros da edição e dos encontros da comunidade AI Brasil."
+          intro="Registros da edição e dos encontros do Ecossistema AI Brasil."
         >
           <Gallery />
         </Section>
@@ -131,7 +131,7 @@ function LegacyEdition() {
                 Leve o registro do <span className="text-brand-gradient">Upload</span> com você
               </h2>
               <p className="mt-4 text-base text-muted-foreground sm:text-lg">
-                Fotos e vídeos da edição de 14 de agosto disponíveis para a comunidade.
+                Fotos e vídeos da edição de 14 de agosto disponíveis para o Ecossistema AI Brasil.
               </p>
               <RsvpButton
                 className="mt-8"

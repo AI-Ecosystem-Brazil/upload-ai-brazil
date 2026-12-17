@@ -17,3 +17,6 @@
 - [x] Validar página Araras em desktop e celular
 - Novas imagens recebidas e destinadas aos logos Da Minha Vó, Grupo Primordium, JHS INFO e ao retrato de Gustavo Timachi.
 - [x] Melhorar o contraste do Grupo Primordium, atualizar JHS INFO e ampliar WAR/FHO
+
+- [x] Padronizar a comunicação das duas edições como Ecossistema AI Brasil, preservando links e imagens.
+- [x] Validar textos, menu, agenda e botões no computador e celular, sem publicar.

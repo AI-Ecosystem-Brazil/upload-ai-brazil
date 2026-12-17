@@ -38,7 +38,7 @@ export function RsvpButton({
 export const COMMUNITY_URL = "https://ai.eco.br";
 export const SUPPORT_URL = "https://sou.aibrasil.ai/";
 
-/** Ação principal de edições realizadas: mídia real quando existir, senão a comunidade. */
+/** Ação principal de edições realizadas: mídia real quando existir, senão o Ecossistema AI Brasil. */
 export function PastEditionCta({
   className,
   variant = "solid",
@@ -63,7 +63,7 @@ export function PastEditionCta({
     <RsvpButton
       className={className}
       variant={variant}
-      label="Continuar na comunidade"
+      label="Continuar no Ecossistema AI Brasil"
       href={COMMUNITY_URL}
     />
   );

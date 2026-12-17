@@ -65,7 +65,7 @@ export function SiteFooter({ crossLink }: { crossLink?: { to: string; label: str
               rel="noreferrer noopener"
               className="text-sm text-muted-foreground transition-colors hover:text-foreground"
             >
-              Comunidade AI Brasil · fale com a organização
+              Ecossistema AI Brasil · fale com a organização
             </a>
           ) : null}
         </div>

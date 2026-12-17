@@ -229,7 +229,7 @@ const PALCO: Session[] = [
     title: "Ecossistema e IA",
     people: [
       { name: "Guta Raeder", role: "Mestre de Cerimônia" },
-      { name: "Comunidade AI Brasil", role: "Comunidade" },
+      { name: "Ecossistema AI Brasil", role: "Ecossistema AI Brasil" },
     ],
   },
 ];

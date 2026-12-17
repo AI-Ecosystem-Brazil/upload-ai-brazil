@@ -204,7 +204,7 @@ const AGENDA: Session[] = [
     kind: "painel",
     title: "Juntos somos mais fortes: movimento de Inteligência Artificial",
     description:
-      "A força da colaboração no ecossistema brasileiro de IA: comunidades, eventos e instituições mostram como estão unindo forças para acelerar a Inteligência Artificial no Brasil.",
+      "A força da colaboração no ecossistema brasileiro de IA: iniciativas do Ecossistema AI Brasil, eventos e instituições mostram como estão unindo forças para acelerar a Inteligência Artificial no Brasil.",
     people: [
       {
         name: "Marcos Oliveira",
@@ -241,8 +241,7 @@ const AGENDA: Session[] = [
     time: "15h30",
     period: "tarde",
     kind: "palestra",
-    title:
-      "Geração IA 2027 — da imaginação à inovação: a IA como motor da nova economia criativa",
+    title: "Geração IA 2027 — da imaginação à inovação: a IA como motor da nova economia criativa",
     description:
       "Muzy Jorge, criador do AI Summit Brasil e autor do livro “AI 360º, Além dos Algoritmos”, revela como a IA está redesenhando a economia criativa — e o que vem pela frente até 2027.",
     people: [
@@ -443,7 +442,7 @@ const AGENDA: Session[] = [
     period: "noite",
     kind: "momento",
     title: "Networking e encerramento",
-    description: "Conexões finais entre a comunidade e o ecossistema AI Brasil.",
+    description: "Conexões finais no Ecossistema AI Brasil.",
   },
 ];
 
@@ -454,7 +453,6 @@ const SUPPORTERS: Supporter[] = [
   { name: "ABIACOM", logo: logoAbiacom.url },
   { name: "ANAMID", logo: logoAnamid.url },
   {
-
     name: "Instituto da Maturidade Digital",
     logo: logoInstitutoMaturidade.url,
     light: true,

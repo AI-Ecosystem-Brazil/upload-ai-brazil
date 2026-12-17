@@ -84,7 +84,7 @@ export const PHOTOS: Record<string, string> = {
   "Leandro Mastellini": leandroFoto.url,
   "Leila Navarro": leilaFoto.url,
   "Leonardo Santos": leonardoFoto.url,
-  
+
   "Luis Rodeguero": luisFoto.url,
   "Maurício Conte": mauricioFoto.url,
   "Michael Silva": michaelFoto.url,
@@ -104,7 +104,7 @@ export const PHOTOS: Record<string, string> = {
   "Guta Raeder": gutaFoto.url,
   "André Magno": andreMagnoFoto.url,
   "Pietro Mauro": pietroFoto.url,
-  "Comunidade AI Brasil": seloAraras.url,
+  "Ecossistema AI Brasil": seloAraras.url,
   "Valdir Pandolfi": valdirPandolfiFoto.url,
   "Bruno Velloso": brunoVellosoFoto.url,
   "Italo de França": italoFrancaFoto.url,
@@ -113,11 +113,7 @@ export const PHOTOS: Record<string, string> = {
   "Gustavo Timachi": gustavoTimachiFoto.url,
 };
 
-export const KEYNOTE_SPEAKERS = new Set([
-  "Pedro Chiamulera",
-  "Marco Riveiros",
-  "Aline Bocardo",
-]);
+export const KEYNOTE_SPEAKERS = new Set(["Pedro Chiamulera", "Marco Riveiros", "Aline Bocardo"]);
 
 export const RECOGNIZED_PEOPLE = new Set([
   "André Almeida",
@@ -135,7 +131,6 @@ export function isKeynoteSpeaker(name: string): boolean {
 export function isRecognizedPerson(name: string): boolean {
   return RECOGNIZED_PEOPLE.has(name);
 }
-
 
 export function photoOf(name: string): string | undefined {
   return PHOTOS[name];
