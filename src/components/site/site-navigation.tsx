@@ -49,7 +49,10 @@ export function SiteNavigation({ crossLink }: { crossLink?: CrossLink }) {
   }, [open]);
 
   return (
-    <nav className="fixed inset-x-0 top-0 z-50 border-b border-border/70 bg-background/90 backdrop-blur-xl">
+    <nav
+      aria-label="Navegação da edição"
+      className="sticky top-0 z-50 border-b border-border/70 bg-background/90 backdrop-blur-xl"
+    >
       <div className="mx-auto grid h-16 w-full max-w-6xl grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 sm:px-8">
         <Link to="/" className="min-w-0" aria-label="AI Brasil — início">
           <img

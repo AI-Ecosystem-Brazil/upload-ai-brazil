@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import logoAsset from "@/assets/logo-aibrasil.png.asset.json";
+import { MapaDoEcossistema } from "@/ai-brasil";
 import { useEdition } from "@/data/edition-context";
 import { PastEditionCta, RsvpButton } from "@/components/site/rsvp-button";
 
@@ -8,8 +9,9 @@ export function SiteFooter({ crossLink }: { crossLink?: { to: string; label: str
   const isPast = edition.status === "past";
 
   return (
-    <footer className="border-t border-border py-14">
-      <div className="mx-auto grid w-full max-w-6xl gap-10 px-5 sm:px-8 md:grid-cols-[1fr_auto_auto] md:items-start">
+    <footer className="border-t border-border">
+      <MapaDoEcossistema site="upload" />
+      <div className="mx-auto grid w-full max-w-6xl gap-10 px-5 py-14 sm:px-8 md:grid-cols-[1fr_auto_auto] md:items-start">
         <div>
           <img
             src={logoAsset.url}

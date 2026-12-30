@@ -9,6 +9,8 @@ import { Venue } from "@/components/site/venue";
 import { SponsorGrid } from "@/components/site/sponsor-grid";
 import { COMMUNITY_URL, RsvpButton, SUPPORT_URL } from "@/components/site/rsvp-button";
 import { SiteFooter } from "@/components/site/site-footer";
+import { SiteNavigation } from "@/components/site/site-navigation";
+import { AnelDeLinks, Memberships } from "@/ai-brasil";
 import { WhatsAppFab } from "@/components/site/whatsapp-fab";
 import { BackToTop } from "@/components/site/back-to-top";
 
@@ -65,6 +67,9 @@ function Index() {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(eventJsonLd) }}
         />
+
+        <AnelDeLinks site="upload" />
+        <SiteNavigation crossLink={CROSS_LINK} />
 
         <Hero
           titleLead="Upload AI Brasil"
@@ -167,6 +172,8 @@ function Index() {
             </Reveal>
           </div>
         </section>
+
+        <Memberships />
 
         <SiteFooter crossLink={CROSS_LINK} />
 

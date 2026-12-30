@@ -3,7 +3,6 @@ import seloAsset from "@/assets/selo-aibrasil.png.asset.json";
 import { useEdition } from "@/data/edition-context";
 import { Countdown } from "@/components/site/countdown";
 import { PastEditionCta, RsvpButton } from "@/components/site/rsvp-button";
-import { SiteNavigation } from "@/components/site/site-navigation";
 
 export function Hero({
   titleLead,
@@ -23,14 +22,13 @@ export function Hero({
 
   return (
     <header className="relative overflow-hidden">
-      <SiteNavigation {...(crossLink ? { crossLink } : {})} />
       <div aria-hidden className="circuit-grid absolute inset-0 opacity-60" />
       <div
         aria-hidden
         className="absolute -top-40 left-1/2 h-[520px] w-[520px] -translate-x-1/2 rounded-full bg-primary/10 blur-3xl"
       />
 
-      <div className="relative mx-auto w-full max-w-6xl px-5 pb-16 pt-28 sm:px-8 sm:pb-24 sm:pt-36">
+      <div className="relative mx-auto w-full max-w-6xl px-5 pb-16 pt-12 sm:px-8 sm:pb-24 sm:pt-20">
         <div className="grid items-center gap-8 lg:grid-cols-[1.15fr_0.85fr] lg:gap-12">
           <div>
             <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 sm:flex sm:flex-wrap">

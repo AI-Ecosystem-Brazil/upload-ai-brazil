@@ -11,6 +11,8 @@ import { Gallery } from "@/components/site/gallery";
 import { LegacyDownloadCta } from "@/components/site/legacy-download-cta";
 import { RsvpButton } from "@/components/site/rsvp-button";
 import { SiteFooter } from "@/components/site/site-footer";
+import { SiteNavigation } from "@/components/site/site-navigation";
+import { AnelDeLinks, Memberships } from "@/ai-brasil";
 
 const TITLE = "Upload AI Brasil Experience 2026 — edição São Paulo (realizada)";
 const DESCRIPTION =
@@ -65,6 +67,9 @@ function LegacyEdition() {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(eventJsonLd) }}
         />
+
+        <AnelDeLinks site="upload" />
+        <SiteNavigation crossLink={CROSS_LINK} />
 
         <Hero
           titleLead="Upload"
@@ -141,6 +146,8 @@ function LegacyEdition() {
             </Reveal>
           </div>
         </section>
+
+        <Memberships />
 
         <SiteFooter crossLink={CROSS_LINK} />
 
